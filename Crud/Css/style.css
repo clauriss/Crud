@@ -1,0 +1,186 @@
+/*  1. CONFIGURAÇÕES GLOBAIS E VARIÁVEIS */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --cor-fundo: #f8f7fa;
+    --cor-branco: #ffffff;
+    --cor-roxo-principal: #6a5acd;
+    --cor-roxo-hover: #5a4bbf;
+    --cor-roxo-claro: #edeafd;
+    --cor-texto-principal: #333333;
+    --cor-borda-suave: #e0e0e0;
+    --cor-vermelho-delete: #e74c3c;
+    --cor-vermelho-delete-hover: #c0392b;
+    --sombra-suave: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --fonte-principal: 'Poppins', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto-principal);
+    line-height: 1.6;
+}
+
+/* 2. HEADER E MAIN */
+header {
+    background-color: var(--cor-roxo-principal);
+    color: var(--cor-branco);
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+main { max-width: 900px; margin: 2rem auto; padding: 1rem; }
+                     
+/* 3. BOTÕES */
+.btn {
+    display: inline-block; padding: 0.7rem 1.5rem; border-radius: 5px;
+    text-decoration: none; font-weight: 600; text-align: center;
+    transition: background-color 0.3s, transform 0.2s;
+    cursor: pointer; border: none; font-size: 1rem;
+    font-family: var(--fonte-principal);
+}
+.btn:hover { transform: translateY(-2px); }
+
+.btn-principal { background-color: var(--cor-roxo-principal); color: var(--cor-branco); }
+.btn-principal:hover { background-color: var(--cor-roxo-hover); }
+
+.btn-secundario { background-color: transparent; color: var(--cor-roxo-principal); border: 2px solid var(--cor-roxo-principal); }
+
+.btn-deletar { background-color: var(--cor-vermelho-delete); color: var(--cor-branco); padding: 0.4rem 0.8rem; }
+.btn-deletar:hover { background-color: var(--cor-vermelho-delete-hover); }
+
+/* 4. SEÇÃO DO FORMULÁRIO (cadastro.html) */
+#container-cadastro {
+    background-color: var(--cor-branco); padding: 2.5rem;
+    border-radius: 8px; box-shadow: var(--sombra-suave);
+}
+#container-cadastro h2 { text-align: center; margin-bottom: 2rem; color: var(--cor-roxo-principal); }
+
+#formulario-aluno input, #formulario-aluno select {
+    width: 100%; padding: 0.8rem 1rem; margin-bottom: 1rem;
+    border: 1px solid var(--cor-borda-suave); border-radius: 5px;
+    font-size: 1rem; font-family: var(--fonte-principal);
+    background-color: var(--cor-branco);
+}
+#formulario-aluno .acoes { display: flex; gap: 1rem; margin-top: 1.5rem; }
+
+.error-message { color: var(--cor-vermelho-delete); font-size: 0.8rem; display: none; margin-top: -0.75rem; margin-bottom: 0.75rem; }
+
+/* INDEX.HTML */
+#cabecalho-lista { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+#container-pesquisa input { width: 100%; padding: 0.8rem 1rem; margin-bottom: 2rem; border: 1px solid var(--cor-borda-suave); border-radius: 5px; font-size: 1rem; }
+.grupo-semestre { background-color: var(--cor-branco); margin-bottom: 1.5rem; border-radius: 8px; box-shadow: var(--sombra-suave); overflow: hidden; }
+.grupo-semestre__titulo { background-color: var(--cor-roxo-claro); color: var(--cor-roxo-principal); padding: 0.8rem 1.5rem; font-size: 1.2rem; }
+.item-aluno { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; border-top: 1px solid var(--cor-borda-suave); }
+.item-aluno__link { text-decoration: none; color: var(--cor-texto-principal); font-weight: 600; transition: color 0.3s; }
+.item-aluno__link:hover { color: var(--cor-roxo-principal); }
+.item-aluno__acoes { display: flex; gap: 0.5rem; margin-left: 0.5rem; }
+
+/* PERFIL.HTML */
+#container-perfil {
+    background-color: var(--cor-branco); padding: 2.5rem; border-radius: 8px;
+    box-shadow: var(--sombra-suave); display: flex; gap: 2rem; align-items: flex-start;
+}
+.perfil-foto { flex-shrink: 0; }
+.perfil-foto img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid var(--cor-roxo-claro); }
+.perfil-dados h2 { color: var(--cor-roxo-principal); margin-bottom: 0.5rem; }
+.perfil-dados p { margin-bottom: 0.75rem; line-height: 1.5; }
+.perfil-dados strong { color: #555; }
+.perfil-acoes { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem; }
+/*  1. CONFIGURAÇÕES GLOBAIS E VARIÁVEIS */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --cor-fundo: #f8f7fa;
+    --cor-branco: #ffffff;
+    --cor-roxo-principal: #6a5acd;
+    --cor-roxo-hover: #5a4bbf;
+    --cor-roxo-claro: #edeafd;
+    --cor-texto-principal: #333333;
+    --cor-borda-suave: #e0e0e0;
+    --cor-vermelho-delete: #e74c3c;
+    --cor-vermelho-delete-hover: #c0392b;
+    --sombra-suave: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --fonte-principal: 'Poppins', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto-principal);
+    line-height: 1.6;
+}
+
+/* 2. HEADER E MAIN */
+header {
+    background-color: var(--cor-roxo-principal);
+    color: var(--cor-branco);
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+main { max-width: 900px; margin: 2rem auto; padding: 1rem; }
+                     
+/* 3. BOTÕES */
+.btn {
+    display: inline-block; padding: 0.7rem 1.5rem; border-radius: 5px;
+    text-decoration: none; font-weight: 600; text-align: center;
+    transition: background-color 0.3s, transform 0.2s;
+    cursor: pointer; border: none; font-size: 1rem;
+    font-family: var(--fonte-principal);
+}
+.btn:hover { transform: translateY(-2px); }
+
+.btn-principal { background-color: var(--cor-roxo-principal); color: var(--cor-branco); }
+.btn-principal:hover { background-color: var(--cor-roxo-hover); }
+
+.btn-secundario { background-color: transparent; color: var(--cor-roxo-principal); border: 2px solid var(--cor-roxo-principal); }
+
+.btn-deletar { background-color: var(--cor-vermelho-delete); color: var(--cor-branco); padding: 0.4rem 0.8rem; }
+.btn-deletar:hover { background-color: var(--cor-vermelho-delete-hover); }
+
+/* 4. SEÇÃO DO FORMULÁRIO (cadastro.html) */
+#container-cadastro {
+    background-color: var(--cor-branco); padding: 2.5rem;
+    border-radius: 8px; box-shadow: var(--sombra-suave);
+}
+#container-cadastro h2 { text-align: center; margin-bottom: 2rem; color: var(--cor-roxo-principal); }
+
+#formulario-aluno input, #formulario-aluno select {
+    width: 100%; padding: 0.8rem 1rem; margin-bottom: 1rem;
+    border: 1px solid var(--cor-borda-suave); border-radius: 5px;
+    font-size: 1rem; font-family: var(--fonte-principal);
+    background-color: var(--cor-branco);
+}
+#formulario-aluno .acoes { display: flex; gap: 1rem; margin-top: 1.5rem; }
+
+.error-message { color: var(--cor-vermelho-delete); font-size: 0.8rem; display: none; margin-top: -0.75rem; margin-bottom: 0.75rem; }
+
+/* INDEX.HTML */
+#cabecalho-lista { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+#container-pesquisa input { width: 100%; padding: 0.8rem 1rem; margin-bottom: 2rem; border: 1px solid var(--cor-borda-suave); border-radius: 5px; font-size: 1rem; }
+.grupo-semestre { background-color: var(--cor-branco); margin-bottom: 1.5rem; border-radius: 8px; box-shadow: var(--sombra-suave); overflow: hidden; }
+.grupo-semestre__titulo { background-color: var(--cor-roxo-claro); color: var(--cor-roxo-principal); padding: 0.8rem 1.5rem; font-size: 1.2rem; }
+.item-aluno { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; border-top: 1px solid var(--cor-borda-suave); }
+.item-aluno__link { text-decoration: none; color: var(--cor-texto-principal); font-weight: 600; transition: color 0.3s; }
+.item-aluno__link:hover { color: var(--cor-roxo-principal); }
+.item-aluno__acoes { display: flex; gap: 0.5rem; margin-left: 0.5rem; }
+
+/* PERFIL.HTML */
+#container-perfil {
+    background-color: var(--cor-branco); padding: 2.5rem; border-radius: 8px;
+    box-shadow: var(--sombra-suave); display: flex; gap: 2rem; align-items: flex-start;
+}
+.perfil-foto { flex-shrink: 0; }
+.perfil-foto img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid var(--cor-roxo-claro); }
+.perfil-dados h2 { color: var(--cor-roxo-principal); margin-bottom: 0.5rem; }
+.perfil-dados p { margin-bottom: 0.75rem; line-height: 1.5; }
+.perfil-dados strong { color: #555; }
+.perfil-acoes { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem; }

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar / Editar Aluno</title>
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+    <header><h1>Gerenciador Acadêmico</h1></header>
+    <main>
+        <div id="container-cadastro">
+            <h2 id="titulo-formulario">Cadastrar Novo Aluno</h2>
+            <form id="formulario-aluno" novalidate>
+                
+                <h4>Dados Pessoais</h4>
+                <input type="text" id="nome" placeholder="Nome Completo" required>
+                
+                <label for="anoNascimento">Data de Nascimento:</label>
+                <input type="date" id="anoNascimento" required>
+                
+                <select id="estadoCivil" required>
+                    <option value="" disabled selected>Estado Civil...</option>
+                    <option value="Solteiro(a)">Solteiro(a)</option>
+                    <option value="Casado(a)">Casado(a)</option>
+                    <option value="Divorciado(a)">Divorciado(a)</option>
+                    <option value="Viúvo(a)">Viúvo(a)</option>
+                </select>
+
+                <input type="email" id="email" placeholder="E-mail" required>
+                <input type="url" id="fotoUrl" placeholder="URL da Foto do Perfil">
+                
+                <h4>Dados Acadêmicos</h4>
+                <input type="text" id="matricula" placeholder="Matrícula (8 dígitos)" required maxlength="8">
+                <input type="text" id="curso" placeholder="Curso" required>
+                <input type="text" id="semestreEntrada" placeholder="Semestre de Entrada (Ex: 2025.1)" required>
+                
+                <label for="status">Status do Aluno:</label>
+                <select id="status" required>
+                    <option value="Ativo">Ativo</option>
+                    <option value="Trancado">Trancado</option>
+                    <option value="Desistente">Desistente</option>
+                </select>
+                
+                <h4>Endereço</h4>
+                <input type="text" id="cep" placeholder="CEP" required>
+                <input type="text" id="rua" placeholder="Rua / Avenida" required>
+                <input type="text" id="numero" placeholder="Número" required>
+                <input type="text" id="bairro" placeholder="Bairro" required>
+                <input type="text" id="cidade" placeholder="Cidade" required readonly>
+                <input type="text" id="estado" placeholder="Estado" required readonly>
+
+                <div class="acoes">
+                    <button type="submit" class="btn btn-principal">Salvar</button>
+                    <a href="index.html" class="btn btn-secundario">Cancelar</a>
+                </div>
+            </form>
+        </div>
+    </main>
+    <script src="JavaScript/cadastro.js"></script>
+</body>
+</html>

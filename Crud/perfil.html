@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil do Aluno</title>
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+    <header><h1>Gerenciador Acadêmico</h1></header>
+    <main>
+        <div id="container-perfil">
+            <div class="perfil-foto">
+                <img id="foto-aluno" src="https://placehold.co/150x150/edeafd/6a5acd?text=Foto" alt="Foto do Aluno">
+            </div>
+            <div class="perfil-dados">
+                <h2 id="nome-aluno">Carregando...</h2>
+                <p><strong>Matrícula:</strong> <span id="matricula-aluno"></span></p>
+                <p><strong>Curso:</strong> <span id="curso-aluno"></span></p>
+                <p><strong>Semestre de Entrada:</strong> <span id="semestre-aluno"></span></p>
+                <p><strong>Email:</strong> <span id="email-aluno"></span></p>
+                <p><strong>Data de Nascimento:</strong> <span id="nascimento-aluno"></span></p>
+                <p><strong>Estado Civil:</strong> <span id="estadocivil-aluno"></span></p>
+                <p><strong>Endereço:</strong> <span id="endereco-aluno"></span></p>
+                <p><strong>Status:</strong> <span id="status-aluno"></span></p>
+
+                <div class="perfil-acoes">
+                    <a href="#" id="btn-alterar-dados" class="btn btn-principal">Alterar Dados</a>
+                    <button id="btn-excluir" class="btn btn-deletar">Excluir Aluno</button>
+                </div>
+            </div>
+        </div>
+        <a href="index.html" style="display: block; text-align: center; margin-top: 2rem;">Voltar para a Lista</a>
+    </main>
+    <script src="JavaScript/perfil.js"></script>
+</body>
+</html>
